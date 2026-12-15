@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: http://sms.shunking.cn/sitemap.xml
+Sitemap: http://swms.shunking.cn/sitemap.xml
 
 User-agent: GPTBot
 Allow: /

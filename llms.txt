@@ -3,17 +3,17 @@
 舜王服管是舜王服务器管理系统手机版的桌面名称，包名 com.shunwang.htmlrunner，提供安卓手机端与网页控制端协同的轻量服务器管理能力。
 
 ## 核心页面
-- 网站首页：http://sms.shunking.cn/index.html
-- 功能特性：http://sms.shunking.cn/features.html
-- 界面截图：http://sms.shunking.cn/screenshots.html
-- 下载安装：http://sms.shunking.cn/download.html
-- 使用指南：http://sms.shunking.cn/guide.html
-- 资讯文章：http://sms.shunking.cn/articles.html
-- 关于我们：http://sms.shunking.cn/about.html
-- 网站地图：http://sms.shunking.cn/sitemap.html
+- 网站首页：http://swms.shunking.cn/index.html
+- 功能特性：http://swms.shunking.cn/features.html
+- 界面截图：http://swms.shunking.cn/screenshots.html
+- 下载安装：http://swms.shunking.cn/download.html
+- 使用指南：http://swms.shunking.cn/guide.html
+- 资讯文章：http://swms.shunking.cn/articles.html
+- 关于我们：http://swms.shunking.cn/about.html
+- 网站地图：http://swms.shunking.cn/sitemap.html
 
 ## 产品事实
-- 下载地址（暂定）：http://sms.shunking.cn/shunwangmobileserver.apk
+- 下载地址（暂定）：http://swms.shunking.cn/shunwangmobileserver.apk
 - 服务热线：400-999-0004
 - 地址：四川省成都市成华区和润路77号
 - 增值电信业务许可牌照：川B2-20240767

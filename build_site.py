@@ -11,7 +11,7 @@ SKILL_GEN = r"C:\Users\赵保路\AppData\Local\Doubao\User Data\Default\.doubao\
 sys.path.insert(0, SKILL_GEN)
 from site_core import Site, ANCHOR_MAP  # noqa: E402
 
-BASE = "http://sms.shunking.cn/"
+BASE = "http://swms.shunking.cn/"
 TODAY = "2026-12-14"
 ORG = {
     "name": "成都舜王科技有限公司互联网事业部",
@@ -75,10 +75,10 @@ def page(fname, title, desc, kw, body, active="", hero_img="assets/screenshots/w
             f.write(html)
     return result
 
-def cta(title="下载舜王服管 APK", lead="下载地址暂定：http://sms.shunking.cn/shunwangmobileserver.apk"):
+def cta(title="下载舜王服管 APK", lead="下载地址暂定：http://swms.shunking.cn/shunwangmobileserver.apk"):
     return '''<section class="section"><div class="wrap"><div class="cta-band">
       <div><h2>%s</h2><p>%s</p></div>
-      <div class="cta-actions"><a class="btn btn-light" href="http://sms.shunking.cn/shunwangmobileserver.apk">下载 APK</a><a class="btn btn-ghost" href="download.html">安装说明</a></div>
+      <div class="cta-actions"><a class="btn btn-light" href="http://swms.shunking.cn/shunwangmobileserver.apk">下载 APK</a><a class="btn btn-ghost" href="download.html">安装说明</a></div>
     </div></div></section>''' % (title, lead)
 
 def img_card(src, alt, title, desc, anchor=""):
@@ -258,11 +258,11 @@ screenshots_body = '''
 download_body = '''
 <section class="section"><div class="wrap download-hero">
   <div><span class="kicker" style="color:var(--blue2);font-weight:900;font-size:13px">DOWNLOAD</span><h2 style="font-size:32px;line-height:1.35;margin:10px 0 14px">下载舜王服管 APK</h2>
-  <p style="color:var(--muted)">下载地址暂定：<a href="http://sms.shunking.cn/shunwangmobileserver.apk">http://sms.shunking.cn/shunwangmobileserver.apk</a>。安装后桌面名称为“舜王服管”，应用名称为“舜王服务器管理系统手机版”。</p>
-  <div class="hero-actions" style="margin-top:22px"><a class="btn btn-primary" href="http://sms.shunking.cn/shunwangmobileserver.apk">立即下载 APK</a><a class="btn btn-light" href="guide.html" style="border:1px solid var(--line)">查看安装指南</a></div></div>
+  <p style="color:var(--muted)">下载地址暂定：<a href="http://swms.shunking.cn/shunwangmobileserver.apk">http://swms.shunking.cn/shunwangmobileserver.apk</a>。安装后桌面名称为“舜王服管”，应用名称为“舜王服务器管理系统手机版”。</p>
+  <div class="hero-actions" style="margin-top:22px"><a class="btn btn-primary" href="http://swms.shunking.cn/shunwangmobileserver.apk">立即下载 APK</a><a class="btn btn-light" href="guide.html" style="border:1px solid var(--line)">查看安装指南</a></div></div>
   <div class="download-card"><h2>安装包信息</h2><div class="download-meta">
     <div><b>产品名称</b><span>舜王服务器管理系统手机版</span></div><div><b>桌面名称</b><span>舜王服管</span></div>
-    <div><b>包名</b><span>com.shunwang.htmlrunner</span></div><div><b>下载地址</b><span>sms.shunking.cn</span></div>
+    <div><b>包名</b><span>com.shunwang.htmlrunner</span></div><div><b>下载地址</b><span>swms.shunking.cn</span></div>
   </div><p style="color:var(--muted);font-size:13px">当前下载地址为暂定地址，正式发布时如更换域名或版本号，以本页更新为准。</p></div>
 </div></section>
 <section class="section alt"><div class="wrap"><div class="prose">
@@ -298,7 +298,7 @@ about_body = '''
 <section class="section"><div class="wrap split">
   <div class="split-copy"><span class="kicker" style="color:var(--blue2);font-weight:900;font-size:13px">ABOUT</span><h2>成都舜王科技有限公司互联网事业部</h2>
   <p>舜王服管由成都舜王科技有限公司互联网事业部提供，产品面向安卓手机轻量服务器、个人站点、小型网站和现场运维场景。我们将手机端服务管理与网页端精细控制结合，覆盖建站、文件、数据库、FTP、DDNS、备份、上云与环境管理。</p>
-  <ul class="check-list"><li>产品名称：舜王服务器管理系统手机版</li><li>桌面名称：舜王服管</li><li>下载地址：http://sms.shunking.cn/shunwangmobileserver.apk</li><li>服务热线：400-999-0004</li><li>办公地址：四川省成都市成华区和润路77号</li></ul>
+  <ul class="check-list"><li>产品名称：舜王服务器管理系统手机版</li><li>桌面名称：舜王服管</li><li>下载地址：http://swms.shunking.cn/shunwangmobileserver.apk</li><li>服务热线：400-999-0004</li><li>办公地址：四川省成都市成华区和润路77号</li></ul>
   <a class="btn btn-primary" href="download.html">下载产品</a></div>
   <div class="split-media"><img src="assets/app-icon.png" alt="舜王服管应用图标" style="max-width:320px;margin:0 auto"></div>
 </div></section>
@@ -315,7 +315,7 @@ about_body = '''
 
 # ---------------- 文章数据 ----------------
 ARTICLES = [
-("article-01","舜王服管是什么：安卓手机变身轻量服务器管理终端","产品入门","舜王服管是舜王服务器管理系统手机版的桌面名称，把安卓手机作为轻量服务器和现场运维终端，同时提供手机原生界面与网页控制端。",["手机端可启停服务、查看状态、配置 FTP 和添加网站","网页端通过 8000 端口提供表单、文件和备份等精细操作","适合个人站点、测试环境、现场调试和小型网站维护","当前下载地址为 sms.shunking.cn 下的 APK 暂定地址"],["下载 APK 并安装","打开舜王服管并启动全部服务","查看手机局域网 IP","用浏览器访问 8000 端口"],"首次使用前建议先完成备份、记录局域网 IP，并确认手机与电脑处于同一网络。"),
+("article-01","舜王服管是什么：安卓手机变身轻量服务器管理终端","产品入门","舜王服管是舜王服务器管理系统手机版的桌面名称，把安卓手机作为轻量服务器和现场运维终端，同时提供手机原生界面与网页控制端。",["手机端可启停服务、查看状态、配置 FTP 和添加网站","网页端通过 8000 端口提供表单、文件和备份等精细操作","适合个人站点、测试环境、现场调试和小型网站维护","当前下载地址为 swms.shunking.cn 下的 APK 暂定地址"],["下载 APK 并安装","打开舜王服管并启动全部服务","查看手机局域网 IP","用浏览器访问 8000 端口"],"首次使用前建议先完成备份、记录局域网 IP，并确认手机与电脑处于同一网络。"),
 ("article-02","手机端与网页端如何协同管理网站","双端协同","手机端适合快速查看和现场操作，网页端适合长时间编辑表单、批量处理文件和管理复杂配置，两端共用同一套服务数据。",["手机端：服务启停、添加网站、FTP、待机日志","网页端：网站编辑、文件管理、备份、环境和 DDNS","手机现场发现问题后，可立即用电脑网页端深入处理","网页端截图与手机端截图均来自实际产品界面"],["在手机主界面启动服务","在电脑浏览器访问手机 IP 的 8000 端口","在网页端完成网站和文件配置","回到手机待机页查看运行日志"],"不要同时在两端执行删除网站、清空备份等高危操作，避免状态交叉。"),
 ("article-03","首次安装舜王服管后的服务启动顺序","安装初始化","首次安装后应先完成权限授予和运行环境初始化，再启动 PHP、数据库、FTP 等服务，最后访问网页控制端。",["授予存储、网络、通知和后台运行权限","等待 PHP、MariaDB、phpMyAdmin 等组件准备完成","先启动全部服务，再检查各组件状态","通过手机局域网 IP 加 8000 端口访问控制端"],["打开舜王服管","点击启动全部服务","查看服务状态是否正常","浏览器访问 http://手机IP:8000/"],"若服务启动失败，先查看手机存储空间、权限和实时日志，再尝试重启服务。"),
 ("article-04","如何在手机上添加第一个 PHP 网站","网站管理","手机端添加网站适合快速创建站点，网页端编辑页则提供域名、端口、运行环境、密码、404、伪静态和 HTTPS 等完整配置。",["填写网站名称、绑定域名和访问端口","选择 PHP 5.2 或 PHP 8.5 等运行环境","设置用户名和 MySQL/FTP 统一密码","保存后上传程序文件并配置默认首页"],["进入添加网站弹窗","填写基础信息与运行环境","确认站点目录和端口","保存并在文件管理中上传程序"],"网站端口应避免与已有服务冲突；绑定域名未配置 DNS 时，可先通过 IP 加端口访问测试。"),
@@ -363,7 +363,7 @@ page("screenshots.html","界面截图_手机端_网页端_舜王服管 - 界面�
 ("assets/screenshots/phone/phone-standby.png","手机端待机与实时日志","横屏待机页分区展示设备、IP、CPU、网速、时间、地区和运行日志。",'<a class="btn btn-primary" href="screenshots.html#phone">手机端截图</a><a class="btn btn-ghost" href="guide.html">使用指南</a>'),
 ("assets/screenshots/web/web-https.png","网页端配置细节","网站编辑页包含 HTTPS 证书、伪静态、404、默认首页、上云开关和文件管理等配置。",'<a class="btn btn-primary" href="screenshots.html#web">网页端截图</a><a class="btn btn-ghost" href="features.html#sites">网站管理</a>')],crumbs=[("网站首页","index.html"),("界面截图","screenshots.html")])
 page("download.html","下载安装_舜王服管APK_舜王服务器管理系统手机版 - 下载安装","下载舜王服管 APK，桌面名称舜王服管，支持 Android 8.1 及以上 arm64 设备。页面包含安装步骤、系统要求、首次访问和常见问题。","舜王服管下载,舜王服务器管理系统手机版APK,安卓服务器管理APP下载",download_body,active="download.html",hero_slides=[
-("assets/app-icon.png","下载舜王服管 APK","下载地址暂定：http://sms.shunking.cn/shunwangmobileserver.apk，安装后桌面名称为舜王服管。",'<a class="btn btn-primary" href="http://sms.shunking.cn/shunwangmobileserver.apk">立即下载 APK</a><a class="btn btn-ghost" href="guide.html">安装指南</a>'),
+("assets/app-icon.png","下载舜王服管 APK","下载地址暂定：http://swms.shunking.cn/shunwangmobileserver.apk，安装后桌面名称为舜王服管。",'<a class="btn btn-primary" href="http://swms.shunking.cn/shunwangmobileserver.apk">立即下载 APK</a><a class="btn btn-ghost" href="guide.html">安装指南</a>'),
 ("assets/screenshots/web/web-env.png","安装后管理运行环境","环境中心支持 PHP、MariaDB、FTP、phpMyAdmin 等组件的安装、卸载、修复和重启。",'<a class="btn btn-primary" href="features.html#env">环境中心</a><a class="btn btn-ghost" href="guide.html">快速开始</a>'),
 ("assets/screenshots/phone/phone-ftp-server.png","手机端服务与 FTP","手机端可启动全部服务，也可配置 FTP 客户端和 FTP 服务端，便于局域网文件传输。",'<a class="btn btn-primary" href="screenshots.html#phone">查看手机截图</a><a class="btn btn-ghost" href="download.html">再次下载</a>')],crumbs=[("网站首页","index.html"),("下载安装","download.html")])
 page("guide.html","使用指南_首次安装_建站_DDNS_备份_上云 - 使用指南","舜王服管快速开始指南：安装APK、启动服务、访问8000端口、添加网站、管理文件、配置DDNS、备份恢复和开启上云CDN。","舜王服管使用指南,安卓服务器教程,手机建站教程,DDNS配置,上云教程",guide_body,active="guide.html",hero_slides=[
@@ -461,7 +461,7 @@ llms = f'''# 舜王服管产品官网
 - 网站地图：{BASE}sitemap.html
 
 ## 产品事实
-- 下载地址（暂定）：http://sms.shunking.cn/shunwangmobileserver.apk
+- 下载地址（暂定）：http://swms.shunking.cn/shunwangmobileserver.apk
 - 服务热线：400-999-0004
 - 地址：四川省成都市成华区和润路77号
 - 增值电信业务许可牌照：川B2-20240767
