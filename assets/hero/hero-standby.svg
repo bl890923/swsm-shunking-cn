@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="待机页展示IP、CPU、网速与实时运行日志">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041f38"/>
+      <stop offset=".55" stop-color="#083f70"/>
+      <stop offset="1" stop-color="#0e74b8"/>
+    </linearGradient>
+    <linearGradient id="panel3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgba(8,55,92,.92)"/>
+      <stop offset="1" stop-color="rgba(3,24,43,.94)"/>
+    </linearGradient>
+    <linearGradient id="wave3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftShade3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#042642" stop-opacity=".98"/>
+      <stop offset=".60" stop-color="#042642" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#042642" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="scan3" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 11.5H12" stroke="#bfe9ff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg3)"/>
+  <rect width="1600" height="900" fill="url(#scan3)"/>
+  <circle cx="1160" cy="390" r="340" fill="url(#glow3)"/>
+  <circle cx="930" cy="760" r="230" fill="url(#glow3)" opacity=".55"/>
+  <rect width="930" height="900" fill="url(#leftShade3)"/>
+
+  <g transform="translate(800,112)">
+    <rect x="0" y="0" width="680" height="604" rx="30" fill="url(#panel3)" stroke="rgba(186,232,255,.36)" stroke-width="2"/>
+    <circle cx="42" cy="42" r="9" fill="#4ade80"/>
+    <text x="62" y="50" fill="#fff" font-size="24" font-weight="900" font-family="Noto Sans SC,Microsoft YaHei,sans-serif">实时运行状态</text>
+    <rect x="560" y="25" width="82" height="32" rx="16" fill="rgba(56,189,248,.18)" stroke="rgba(125,211,252,.35)"/>
+    <text x="601" y="47" text-anchor="middle" fill="#bfe9ff" font-size="14" font-weight="800" font-family="Noto Sans SC,Microsoft YaHei,sans-serif">LIVE</text>
+
+    <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+      <rect x="35" y="82" width="190" height="92" rx="18" fill="rgba(255,255,255,.08)" stroke="rgba(186,232,255,.16)"/>
+      <text x="55" y="112" fill="#9fc8e2" font-size="14">本机 IP</text>
+      <text x="55" y="148" fill="#fff" font-size="25" font-weight="900">192.168.1.8</text>
+
+      <rect x="245" y="82" width="190" height="92" rx="18" fill="rgba(255,255,255,.08)" stroke="rgba(186,232,255,.16)"/>
+      <text x="265" y="112" fill="#9fc8e2" font-size="14">CPU 占用</text>
+      <text x="265" y="148" fill="#fff" font-size="25" font-weight="900">32%</text>
+      <rect x="350" y="132" width="62" height="8" rx="4" fill="rgba(255,255,255,.14)"/>
+      <rect x="350" y="132" width="20" height="8" rx="4" fill="#38bdf8"/>
+
+      <rect x="455" y="82" width="190" height="92" rx="18" fill="rgba(255,255,255,.08)" stroke="rgba(186,232,255,.16)"/>
+      <text x="475" y="112" fill="#9fc8e2" font-size="14">实时网速</text>
+      <text x="475" y="148" fill="#fff" font-size="23" font-weight="900">↓ 962KB/s</text>
+    </g>
+
+    <rect x="35" y="198" width="610" height="150" rx="20" fill="rgba(255,255,255,.06)" stroke="rgba(186,232,255,.14)"/>
+    <g stroke="rgba(186,232,255,.10)" stroke-width="1">
+      <path d="M55 238H625M55 276H625M55 314H625"/>
+    </g>
+    <path d="M55 318 L105 292 L155 304 L205 258 L255 278 L305 244 L355 266 L405 232 L455 252 L505 220 L555 246 L625 214 L625 330 L55 330 Z" fill="url(#wave3)"/>
+    <path d="M55 318 L105 292 L155 304 L205 258 L255 278 L305 244 L355 266 L405 232 L455 252 L505 220 L555 246 L625 214" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="625" cy="214" r="6" fill="#fff"/>
+
+    <rect x="35" y="372" width="610" height="213" rx="20" fill="#03182b" stroke="rgba(125,211,252,.22)"/>
+    <circle cx="60" cy="399" r="6" fill="#ff6b6b"/>
+    <circle cx="80" cy="399" r="6" fill="#fbbf24"/>
+    <circle cx="100" cy="399" r="6" fill="#34d399"/>
+    <text x="122" y="405" fill="#9fc8e2" font-size="14" font-family="Noto Sans SC,Microsoft YaHei,sans-serif">实时运行日志</text>
+
+    <g font-family="Consolas,Microsoft YaHei,monospace" font-size="15.5">
+      <circle cx="58" cy="438" r="4.5" fill="#4ade80"/>
+      <text x="74" y="443" fill="#d9f4ff">[OK] 服务已启动，8000 端口监听中</text>
+      <circle cx="58" cy="474" r="4.5" fill="#38bdf8"/>
+      <text x="74" y="479" fill="#d9f4ff">[DDNS] 域名解析已同步到当前网络</text>
+      <circle cx="58" cy="510" r="4.5" fill="#38bdf8"/>
+      <text x="74" y="515" fill="#d9f4ff">[NET] 网络连接正常，延迟 18ms</text>
+      <circle cx="58" cy="546" r="4.5" fill="#fbbf24"/>
+      <text x="74" y="551" fill="#d9f4ff">[CLOUD] 上云文件逐个核对并上传</text>
+      <circle cx="58" cy="582" r="4.5" fill="#7dd3fc"/>
+      <text x="74" y="587" fill="#d9f4ff">[LOG] 待机页日志持续输出，可追溯</text>
+    </g>
+  </g>
+</svg>
